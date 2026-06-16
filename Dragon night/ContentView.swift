@@ -12,7 +12,7 @@ struct ContentView: View {
         NavigationStack {
 
             ZStack {
-
+//this is the demo app i created
                 backgroundColor
 
                 VStack(spacing: 20) {
